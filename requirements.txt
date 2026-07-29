@@ -1,0 +1,4 @@
+instaloader==4.13.1
+playwright==1.49.0
+
+
